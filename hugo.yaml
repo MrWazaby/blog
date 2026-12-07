@@ -84,5 +84,5 @@ menu:
       weight: 30
     - identifier: CC-BY-NC
       name: CC-BY-NC
-      url: "https://codeberg.org/wazaby/blog/src/branch/main/LICENSE"
+      url: "https://github.com/MrWazaby/blog/blob/main/LICENSE"
       weight: 40

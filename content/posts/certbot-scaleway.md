@@ -6,7 +6,7 @@ tags: ["opensource", "tools"]
 author: "Alexandre"
 ---
 
-If you’re running a homelab behind a NAT or a firewall, exposing port 80/443 for the classic HTTP‑01 challenge is often impossible. That’s exactly the situation I ran into when I started consolidating my services on a private network. The good news? Let’s Encrypt also supports **DNS‑01** validation, which lets you prove domain ownership by creating a temporary TXT record. Since my zones live on **Scaleway DNS**, I tweaked the original [`geerlingguy/ansible-role-certbot`](https://github.com/geerlingguy/ansible-role-certbot) to talk to Scaleway’s API out‑of‑the‑box. The result is the [`ansible‑role‑certbot‑scaleway`](https://codeberg.org/wazaby/ansible-role-certbot-scaleway) role.
+If you’re running a homelab behind a NAT or a firewall, exposing port 80/443 for the classic HTTP‑01 challenge is often impossible. That’s exactly the situation I ran into when I started consolidating my services on a private network. The good news? Let’s Encrypt also supports **DNS‑01** validation, which lets you prove domain ownership by creating a temporary TXT record. Since my zones live on **Scaleway DNS**, I tweaked the original [`geerlingguy/ansible-role-certbot`](https://github.com/geerlingguy/ansible-role-certbot) to talk to Scaleway’s API out‑of‑the‑box. The result is the [`ansible‑role‑certbot‑scaleway`](https://github.com/mrwazaby/ansible-role-certbot-scaleway) role.
 
 Below is the step‑by‑step recipe I use to spin up fresh certificates on a completely isolated host, without ever opening HTTP ports.
 
@@ -23,7 +23,7 @@ Below is the step‑by‑step recipe I use to spin up fresh certificates on a co
 
 ## Quick peek at the role
 
-The fork lives at <https://codeberg.org/wazaby/ansible-role-certbot-scaleway>. Its features are:
+The fork lives at <https://github.com/mrwazaby/ansible-role-certbot-scaleway>. Its features are:
 
 * **Installation methods** – `package`, `snap`, or `source`.  
 * **Renewal automation** – configurable cron schedule (`certbot_auto_renew_*`).  
@@ -39,7 +39,7 @@ The fork lives at <https://codeberg.org/wazaby/ansible-role-certbot-scaleway>. I
 roles:
   - name: ansible-role-certbot-scaleway
     scm: git
-    src: https://codeberg.org/wazaby/ansible-role-certbot-scaleway.git
+    src: https://github.com/mrwazaby/ansible-role-certbot-scaleway.git
     version: 5.5.0
 ```
 

@@ -86,3 +86,7 @@ menu:
       name: CC-BY-NC
       url: "https://github.com/MrWazaby/blog/blob/main/LICENSE"
       weight: 40
+    - identifier: legal
+      name: Mentions légales
+      url: /mentions-legales/
+      weight: 50

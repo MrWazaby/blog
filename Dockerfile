@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 ARG HUGO_VERSION=0.172.0
-FROM alpine:3.22 AS build
+FROM alpine:3.24 AS build
 ARG HUGO_VERSION
 RUN apk add --no-cache ca-certificates git jq \
     && ASSET="hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz" \

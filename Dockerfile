@@ -15,7 +15,7 @@ COPY . .
 RUN git submodule update --init --recursive \
     && hugo --minify
 
-FROM nginxinc/nginx-unprivileged:1.28-alpine
+FROM nginxinc/nginx-unprivileged:1.31-alpine
 COPY --from=build /src/public /usr/share/nginx/html
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 EXPOSE 8080
